@@ -1,2 +1,5 @@
-# NVIDIA-GPU-
-NVIDIA GPU 监控器
+这个程序的核心思路是：定期执行nvidia-smi命令 → 捕获并解析其文本输出 → 将关键数据在图形窗口中更新显示。
+
+主要工具：Tkinter（Python标准GUI库，无需安装）和subprocess（用于执行系统命令）。
+
+功能目标：实时显示GPU利用率、显存使用情况、温度和运行进程。
